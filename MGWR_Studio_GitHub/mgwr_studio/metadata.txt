@@ -1,0 +1,18 @@
+[general]
+name=MGWR Studio
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=多尺度地理加权回归（MGWR / GWR）一体化工作台：数据体检、带宽搜索、系数制图、诊断图表与 HTML 报告。
+about=MGWR Studio 为 QGIS 提供一个面向实际研究的 MGWR / GWR 工作流。它支持自适应与固定核、AICc/AIC/BIC/CV 带宽准则、多尺度带宽、全局 OLS 对比、VIF 与残差空间自相关诊断、系数地图、交互图表、HTML 报告和 GeoPackage 导出。<br><br>依赖：mgwr、libpysal、spglm、matplotlib。首次使用前请确认依赖状态。
+version=1.0.0
+author=MGWR Studio
+email=2944187035@qq.com
+repository=https://github.com/zhao123114514/plugin
+tracker=https://github.com/zhao123114514/plugin/issues
+tags=mgwr,gwr,regression,spatial statistics,geographically weighted
+category=Analysis
+icon=resources/icon.svg
+experimental=False
+deprecated=False
+supportsQt6=False
+changelog=1.0.0 初始版本：MGWR/GWR、数据体检、带宽搜索、独立进程计算、结果图层、图表、HTML/CSV/GeoPackage 导出。
