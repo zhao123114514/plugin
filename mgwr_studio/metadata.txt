@@ -1,0 +1,19 @@
+[general]
+name=MGWR Studio
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=MGWR Studio: an integrated QGIS workbench for multiscale geographically weighted regression (MGWR) and GWR, with diagnostics, bandwidth search, coefficient mapping, charts and reports.
+about=MGWR Studio is a QGIS plugin for MGWR / GWR. It supports adaptive and fixed kernels, AICc/AIC/BIC/CV bandwidth selection, global OLS comparison, VIF and local collinearity diagnostics, residual Moran's I, coefficient maps, HTML/CSV/GeoPackage export, and runs computations in a separate process to keep QGIS responsive.<br><br>MGWR Studio 为 QGIS 提供一个面向实际研究的 MGWR / GWR 工作流。它支持自适应与固定核、AICc/AIC/BIC/CV 带宽准则、多尺度带宽、全局 OLS 对比、VIF 与残差空间自相关诊断、系数地图、交互图表、HTML 报告和 GeoPackage 导出。<br><br>依赖：mgwr、libpysal、spglm、matplotlib。首次使用前请确认依赖状态。
+version=1.0.1
+author=MGWR Studio
+email=2944187035@qq.com
+repository=https://github.com/zhao123114514/plugin
+tracker=https://github.com/zhao123114514/plugin/issues
+homepage=https://github.com/zhao123114514/plugin
+tags=mgwr,gwr,regression,spatial statistics,geographically weighted
+category=Analysis
+icon=resources/icon.svg
+experimental=False
+deprecated=False
+supportsQt6=False
+changelog=1.0.1：安全扫描修复——移除 pickle/subprocess/MD5，改用 JSON+NPZ 进程通信，清理 try/except/pass；新增 .flake8 配置。<br>1.0.0：初始版本。
